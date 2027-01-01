@@ -1,0 +1,526 @@
+{
+  "meta": {
+    "title": "Bnlang - Bangla Programming Language",
+    "description": "Bnlang is a programming language that lets you write code in Bangla or English and build reliable, efficient software for desktops, servers, the web and microcontrollers."
+  },
+  "nav": {
+    "main": "Main",
+    "download": "Download",
+    "github": "Bnlang on GitHub",
+    "openMenu": "Open the menu",
+    "closeMenu": "Close the menu",
+    "skipToContent": "Skip to the content",
+    "docs": "Docs",
+    "learn": "Learn",
+    "blog": "Blog",
+    "tutorial": "Tutorials",
+    "about": "About",
+    "showcase": "Showcase",
+    "packages": "Packages",
+    "resources": "Resources",
+    "releases": "Release Notes",
+    "useCases": "Use cases",
+    "caseStudies": "Case studies"
+  },
+  "theme": {
+    "toggle": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "search": {
+    "open": "Search",
+    "placeholder": "Search the site…",
+    "empty": "Nothing found.",
+    "loading": "Loading…",
+    "description": "Search the docs, Learn and every page of the site.",
+    "pages": "Pages"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "code": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "bangla": "বাংলা",
+    "english": "English",
+    "mixed": "বাংলা + English"
+  },
+  "home": {
+    "badge": "Bnlang · Bangla Programming Language",
+    "slides": {
+      "code": "Code",
+      "install": "Install",
+      "show": "Show: {name}",
+      "build": "Build",
+      "boards": "Microcontrollers"
+    },
+    "build": {
+      "title": "One source, every system",
+      "note": "The grade program from the Code slide, built with --release."
+    },
+    "boards": {
+      "title": "Firmware for every board",
+      "note": "The blink example of each chip package, built with --release: the file that goes onto the board."
+    },
+    "titleStart": "Let Bangla be",
+    "titleEnd": "the language of technology.",
+    "lead": "Bnlang is a programming language that lets you write code in Bangla or English and build reliable, efficient software for desktops, servers, the web and microcontrollers.",
+    "download": "Download Bnlang",
+    "github": "View on GitHub",
+    "points": {
+      "machine": "Machine code",
+      "cross": "Cross-compile",
+      "open": "Open source",
+      "safe": "Memory-safe"
+    },
+    "latest": "Latest release: {version}",
+    "contribute": {
+      "title": "Build Bnlang with us",
+      "text": "Bnlang is open source and made by its community. Every fix, package and translation helps more people write code in their own language.",
+      "github": "Bnlang on GitHub",
+      "items": [
+        {
+          "title": "Write code",
+          "text": "Improve the compiler, the library and the tools."
+        },
+        {
+          "title": "Report a problem",
+          "text": "Found a bug or a confusing message? Open an issue."
+        },
+        {
+          "title": "Share a package",
+          "text": "Publish a library or a board package for others to use."
+        },
+        {
+          "title": "Improve the docs",
+          "text": "Make the guides clearer, in Bangla and in English."
+        }
+      ]
+    },
+    "developers": {
+      "title": "What you can build",
+      "more": "Read the guide",
+      "text": "Bnlang is a system programming language: one language and one toolchain, with a standard library for networking, data and the operating system, from a command-line tool to firmware on a microcontroller.",
+      "items": [
+        {
+          "title": "Command-line tools",
+          "text": "Utilities and developer tools for Windows, macOS and Linux, shipped as a single executable with nothing else to install."
+        },
+        {
+          "title": "Web development",
+          "text": "HTTP and HTTPS servers and APIs with routing, middleware, streaming and WebSockets, and packages for PostgreSQL, MySQL, SQLite and MongoDB."
+        },
+        {
+          "title": "Automation and scripts",
+          "text": "Build steps, file processing and scheduled jobs. Run a .bnl file directly with bnl run, with files, processes, JSON, regular expressions and zip in the library."
+        },
+        {
+          "title": "Embedded and IoT",
+          "text": "Bare-metal firmware for Arduino, ESP32, Raspberry Pi Pico and STM32, with GPIO, UART, timers and watchdogs, and no operating system."
+        },
+        {
+          "title": "WebAssembly",
+          "text": "Fast, safe code for web pages and WASI runtimes, compiled from the same source as your native builds."
+        },
+        {
+          "title": "Libraries for other software",
+          "text": "Shared and static libraries with a generated C header, so existing applications can call your Bnlang code."
+        }
+      ]
+    },
+    "targets": {
+      "title": "Build targets",
+      "text": "Every target the compiler knows. Pass one to bnl build --target or bnl run --target; any computer builds for all of them.",
+      "systems": "Operating systems",
+      "mcu": "Microcontrollers",
+      "mcuText": "A processor family runs any chip built on it; a chip package adds its pins, clocks and drivers.",
+      "examples": "for example"
+    },
+    "features": {
+      "title": "Why Bnlang?",
+      "heading": "Programming in your mother tongue, empowering you to build cutting-edge technology.",
+      "mission": [
+        "Bnlang is a modern programming language designed to make programming more accessible through native-language support. With first-class Bangla keywords, libraries, and intuitive syntax, developers can write code in their own language. Built as a compiled, memory-safe language, Bnlang empowers developers to create reliable, efficient, and high-performance software—from desktop applications and web services to embedded systems. With equivalent Bangla and English syntax, Bnlang bridges native-language innovation with the global developer ecosystem."
+      ],
+      "items": [
+        {
+          "title": "Code in Bangla or English",
+          "text": "Every keyword and library name is available in both languages and compiles to identical output. Mix them freely within a file, or convert an entire file with bnl translate."
+        },
+        {
+          "title": "Native performance",
+          "text": "Compiled ahead of time to optimized machine code. No virtual machine, no interpreter and no runtime to install: a single, self-contained executable."
+        },
+        {
+          "title": "Memory safety",
+          "text": "Ownership and borrowing rules eliminate use-after-free errors and data races at compile time, without a garbage collector or its pauses."
+        },
+        {
+          "title": "Cross-platform builds",
+          "text": "Target Windows, macOS and Linux on x64, x86 and arm64, as well as WebAssembly, and cross-compile for any of them from a single machine."
+        },
+        {
+          "title": "Embedded development",
+          "text": "Run on bare metal on Arduino, ESP32, Raspberry Pi Pico and STM32, with no operating system. bnl run builds the firmware and writes it to the board."
+        },
+        {
+          "title": "Self-hosted compiler",
+          "text": "The Bnlang compiler is written in Bnlang and compiles itself: a demanding, real-world proof of the language's maturity."
+        }
+      ]
+    },
+    "install": {
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux"
+    },
+    "runsOn": {
+      "title": "Runs on",
+      "microcontrollers": "Microcontrollers",
+      "wasm": "Browser, wasmtime"
+    },
+    "start": {
+      "title": "Start in three steps",
+      "text": "From installing bnl to your first program, in Bangla or English.",
+      "steps": [
+        {
+          "title": "Install bnl",
+          "text": "One download for Windows, macOS or Linux, with the compiler and the library inside.",
+          "link": "Download"
+        },
+        {
+          "title": "Learn the language",
+          "text": "The Learn course goes from the first program to ownership and errors, in Bangla and English.",
+          "link": "Start the course"
+        },
+        {
+          "title": "Build something",
+          "text": "Read the docs and the guides, and find packages for databases, the web and boards.",
+          "link": "Read the docs"
+        }
+      ]
+    }
+  },
+  "download": {
+    "title": "Download Bnlang",
+    "lead": "Bnlang {version}, released on {date}. Pick your system, install it with one command, or download the file yourself.",
+    "version": "Version",
+    "newest": "newest",
+    "older": "Bnlang {version}, released on {date}: an older version (the newest is {latest}).",
+    "noFiles": "Bnlang {version} has no file for this system.",
+    "noQuick": "This version is installed by hand (it has no SHA256SUMS.txt for the install command to check against).",
+    "quick": {
+      "title": "Install with one command",
+      "windows": "In PowerShell. It downloads this version, checks its SHA-256, puts it in %LOCALAPPDATA%\\Programs\\Bnlang and adds that folder to your PATH (no administrator rights needed):",
+      "linux": "In a terminal. It downloads this version, checks its SHA-256, puts it in ~/.bnlang and adds that folder to your PATH:",
+      "macos": "In a terminal. It downloads this version for your Mac, checks its SHA-256, puts it in ~/.bnlang and adds that folder to your PATH:",
+      "cmd": "Or in Command Prompt (cmd):"
+    },
+    "systems": {
+      "windows": "Windows",
+      "linux": "Linux",
+      "macos": "macOS"
+    },
+    "archs": {
+      "x64": "64-bit (x64)",
+      "x86": "32-bit (x86)",
+      "arm64": "64-bit ARM (arm64)"
+    },
+    "requirements": {
+      "windows": "Windows 10 or later",
+      "linux": "Linux with glibc 2.35 or later (Ubuntu 22.04, Debian 12, ...)",
+      "macos": "macOS 11 or later"
+    },
+    "install": {
+      "title": "Install by hand",
+      "windows": "In PowerShell, in the folder of the downloaded file:",
+      "linux": "In a terminal, in the folder of the downloaded file:",
+      "macos": "In a terminal, in the folder of the downloaded file (the last line lets macOS open bnl, which is not signed by an Apple developer):",
+      "check": "Open a new terminal and check that it works:"
+    },
+    "build": {
+      "title": "Choose your build",
+      "system": "Operating system",
+      "arch": "Architecture",
+      "button": "Download",
+      "notes": "What is new in {version}",
+      "all": "All releases"
+    },
+    "terminal": {
+      "title": "Install with one command",
+      "window": {
+        "windows": "PowerShell",
+        "linux": "Terminal",
+        "macos": "Terminal"
+      }
+    },
+    "details": {
+      "title": "File details",
+      "file": "File name",
+      "size": "Size",
+      "url": "Download link",
+      "sha256": "SHA-256 checksum",
+      "requirements": "Requirements"
+    },
+    "faq": {
+      "title": "Questions",
+      "items": [
+        {
+          "q": "Which file do I need?",
+          "a": "Most Windows and Linux computers are 64-bit (x64). Choose arm64 for a Mac with Apple silicon (M1 and later) or an ARM board such as a Raspberry Pi 4 or 5, and x86 only for an older 32-bit system. The page picks your system for you."
+        },
+        {
+          "q": "What is in the download?",
+          "a": "The bnl compiler, its library, and the code generator and linker it uses. Nothing else needs to be installed to build programs, including for other systems and for microcontrollers."
+        },
+        {
+          "q": "Where does the install command put bnl?",
+          "a": "On Windows in %LOCALAPPDATA%\\Programs\\Bnlang, and on Linux and macOS in ~/.bnlang. It adds that folder to your PATH and needs no administrator rights. Set BNL_INSTALL_DIR to choose another folder."
+        },
+        {
+          "q": "How do I check a file I downloaded?",
+          "a": "Compare its SHA-256 with the one above: Get-FileHash <file> in PowerShell, sha256sum <file> on Linux, shasum -a 256 <file> on macOS. The install command does this for you."
+        },
+        {
+          "q": "How do I update or remove it?",
+          "a": "To update, run the install command again: it replaces the old version. To remove it, delete the folder and take it out of your PATH."
+        },
+        {
+          "q": "Is there an editor extension?",
+          "a": "Yes: the Bnlang extension for VS Code adds highlighting, suggestions in Bangla and English, errors as you type, formatting, test buttons and debugging."
+        }
+      ]
+    }
+  },
+  "releases": {
+    "title": "Release Notes",
+    "lead": "Every version of Bnlang, newest first, with what is new in each and its files.",
+    "newest": "newest",
+    "files": "Files",
+    "notes": "What is new",
+    "notTranslated": "The release notes are written in English.",
+    "download": "Download"
+  },
+  "learn": {
+    "title": "Learn Bnlang",
+    "lead": "A course from the very beginning: one idea per chapter, each with a small program that grows, and exercises at the end. No programming needed before.",
+    "onThisPage": "On this page",
+    "previous": "Previous chapter",
+    "next": "Next chapter",
+    "menu": "Chapters",
+    "soon": "Not written yet",
+    "notTranslated": "This chapter is not in Bangla yet, so it is shown in English.",
+    "edit": "Edit this chapter on GitHub",
+    "openMenu": "Open the chapters"
+  },
+  "docs": {
+    "title": "Documentation",
+    "lead": "Everything about Bnlang, one thing per page. New here? Start with the introduction.",
+    "groups": {
+      "start": "Start here",
+      "language": "Language",
+      "guides": "Guides"
+    },
+    "onThisPage": "On this page",
+    "previous": "Previous",
+    "next": "Next",
+    "menu": "Docs pages",
+    "notTranslated": "This page is not in Bangla yet, so it is shown in English.",
+    "edit": "Edit this page on GitHub",
+    "soon": "Not written yet",
+    "openMenu": "Open the pages"
+  },
+  "collections": {
+    "blog": {
+      "title": "Blog",
+      "lead": "News about Bnlang: releases, plans and how things work.",
+      "empty": "No posts yet."
+    },
+    "tutorial": {
+      "title": "Tutorials",
+      "lead": "Step-by-step guides to building things with Bnlang.",
+      "empty": "No tutorials yet: the first ones are on their way."
+    },
+    "case-studies": {
+      "title": "Case studies",
+      "lead": "Bnlang in real use: what was built, why Bnlang, and how it went.",
+      "empty": "No case studies yet. Built something with Bnlang? Tell us at info@bnlang.dev."
+    }
+  },
+  "entries": {
+    "feed": "RSS feed",
+    "notTranslated": "This is not in Bangla yet, so it is shown in English.",
+    "read": "Read more →"
+  },
+  "showcase": {
+    "title": "Showcase",
+    "lead": "Programs, libraries and boards made with Bnlang.",
+    "all": "All",
+    "empty": "Nothing here yet. Made something with Bnlang? Tell us at info@bnlang.dev.",
+    "none": "Nothing with this tag.",
+    "filter": "Show by tag",
+    "visit": "Visit"
+  },
+  "packages": {
+    "title": "Packages",
+    "lead": "Libraries for Bnlang, from the package index. Add one to your program with bnl add and its repository.",
+    "add": "Add yours",
+    "addUrl": "https://github.com/bnlang/bnl-packages",
+    "search": "Search packages…",
+    "none": "No package matches.",
+    "noVersion": "no version yet",
+    "install": "Add it to your program",
+    "repo": "Repository",
+    "noReadme": "This package has no README yet.",
+    "heading": "Bnlang Packages",
+    "searchButton": "Search",
+    "addTitle": "Made a library for Bnlang?",
+    "addText": "Add it to the package index so others can find it: open a pull request with its repository.",
+    "version": "Version",
+    "tags": "Tags",
+    "issues": "Report an issue",
+    "back": "All packages",
+    "readme": "README"
+  },
+  "pages": {
+    "notTranslated": "This page is not in Bangla yet, so it is shown in English."
+  },
+  "footer": {
+    "description": "Bangla Programming Language: write code in Bangla, English, or both.",
+    "project": "Bnlang",
+    "start": "Get started",
+    "facebook": "Facebook",
+    "youtube": "YouTube",
+    "linkedin": "LinkedIn",
+    "email": "Email",
+    "made": "Made by {name} and the contributors",
+    "about": "About",
+    "useCases": "Use cases",
+    "caseStudies": "Case studies",
+    "terms": "Terms of use",
+    "privacy": "Privacy",
+    "copyright": "Copyright",
+    "learn": "Learn",
+    "blog": "Blog",
+    "tutorial": "Tutorials",
+    "showcase": "Showcase",
+    "packages": "Packages"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "There is no page at this address.",
+    "home": "Go to the home page"
+  },
+  "useCases": {
+    "title": "Use cases",
+    "lead": "What you can build with Bnlang today, and what the language and its library give you for each.",
+    "read": "Read more"
+  },
+  "about": {
+    "title": "About Bnlang",
+    "lead": "Bnlang (Bangla Programming Language) is a compiled programming language you can write in Bangla, in English, or in both. It lets people who think in Bangla learn and write programs in their own language, and the programs they write are fast and safe.",
+    "facts": {
+      "latest": "Latest version",
+      "releases": "Releases",
+      "systems": "Computer systems",
+      "mcu": "Microcontroller families"
+    },
+    "why": {
+      "title": "Why Bnlang",
+      "text1": "Most people who learn to program have to learn it in a second language. Bnlang gives every keyword and every name in its library a Bangla spelling, so a first program can be written entirely in Bangla.",
+      "text2": "Nothing is lost by starting in Bangla. One command, bnl translate, turns a program into English and back, and one file may mix both. The same compiler, the same library and the same speed serve both languages.",
+      "english": "English",
+      "bangla": "Bangla"
+    },
+    "principles": {
+      "title": "What it stands for",
+      "items": [
+        {
+          "title": "Your own language",
+          "text": "Every keyword, attribute and library name has an English and a Bangla spelling. The documentation comes in both."
+        },
+        {
+          "title": "Fast programs",
+          "text": "Bnlang compiles to native machine code. There is no garbage collector and no runtime to install, so programs start at once and stay small."
+        },
+        {
+          "title": "Safe by default",
+          "text": "Every value has one owner. The compiler checks memory use, null and errors before the program runs, so whole kinds of crashes never happen."
+        },
+        {
+          "title": "One download",
+          "text": "The compiler, the build tool, the formatter, the test runner and the package manager are one program, bnl. Nothing else needs to be installed."
+        }
+      ]
+    },
+    "made": {
+      "title": "How it is made",
+      "text": "Bnlang is built with Bnlang.",
+      "items": [
+        {
+          "title": "A compiler written in Bnlang",
+          "text": "The compiler, bnl, is written in Bnlang itself. Each release is built by the release before it."
+        },
+        {
+          "title": "A library written in Bnlang",
+          "text": "The library (core, alloc and std) is Bnlang code too: text, lists and maps, files, networking, HTTP, TLS, JSON, threads and more."
+        },
+        {
+          "title": "LLVM and LLD inside",
+          "text": "Machine code is made with LLVM and linked with LLD. Both come inside the download, for every system and every target."
+        },
+        {
+          "title": "From computers to chips",
+          "text": "One compiler builds for Windows, Linux, macOS, WebAssembly and eight microcontroller families, from Windows, Linux or macOS."
+        }
+      ]
+    },
+    "open": {
+      "title": "Open source",
+      "text": "Bnlang is free and open source. The compiler and its library are under the MIT license or the Apache License 2.0, as you choose. Read the code, report a problem, suggest an idea or send a change on GitHub.",
+      "repos": [
+        {
+          "name": "bnl",
+          "text": "the compiler and its library"
+        },
+        {
+          "name": "bnlang-website",
+          "text": "this website and the documentation"
+        },
+        {
+          "name": "bnl-vscode",
+          "text": "the editor extension"
+        }
+      ],
+      "all": "All projects on GitHub"
+    },
+    "people": {
+      "title": "Who makes it",
+      "text": "Bnlang is made by {name}, with help from everyone who reports problems, tries things out, writes packages and tells others about it.",
+      "contact": "If you use Bnlang, we would like to hear from you.",
+      "email": "Email us"
+    },
+    "next": {
+      "title": "Where to go next",
+      "items": [
+        {
+          "title": "Learn",
+          "text": "Learn to program with Bnlang, step by step."
+        },
+        {
+          "title": "Documentation",
+          "text": "The language, the library and the tools."
+        },
+        {
+          "title": "Use cases",
+          "text": "What you can build with Bnlang."
+        },
+        {
+          "title": "Download",
+          "text": "Install bnl on your computer."
+        }
+      ]
+    }
+  }
+}

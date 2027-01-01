@@ -1,0 +1,16 @@
+[
+  {
+    "version": "4.0.0",
+    "date": "2027-01-01",
+    "sums": true,
+    "files": [
+      { "system": "windows", "arch": "x64", "name": "bnl-4.0.0-windows-x64.zip", "size": 54809655, "sha256": "4b1f9aa19c9615c7b75c05d6200643d2ed377ec7f445dc2107cb115bd55aebe2" },
+      { "system": "windows", "arch": "x86", "name": "bnl-4.0.0-windows-x86.zip", "size": 53986146, "sha256": "ffe68100f0e25545ad815a310f5ade864180fa694d731f05436ffd9e547248a5" },
+      { "system": "linux", "arch": "x64", "name": "bnl-4.0.0-linux-x64.tar.gz", "size": 72090731, "sha256": "287d8f14ef376ade5bad051af0f0131c4477315e64c261a76074eb4b527d3166" },
+      { "system": "linux", "arch": "x86", "name": "bnl-4.0.0-linux-x86.tar.gz", "size": 81397747, "sha256": "1c09bd9906fe21e658314542793886d56803809eff0b34340b0f3cae79421865" },
+      { "system": "linux", "arch": "arm64", "name": "bnl-4.0.0-linux-arm64.tar.gz", "size": 69376588, "sha256": "a853532939e193bf40485747476d83b2654c0cc02bc3aef6eac6bb1d987c56aa" },
+      { "system": "macos", "arch": "arm64", "name": "bnl-4.0.0-macos-arm64.tar.gz", "size": 54127862, "sha256": "9490d35b7d28d2e7bffcccf79df694a298b7db96f7df3316ba87f40f76799b78" },
+      { "system": "macos", "arch": "x64", "name": "bnl-4.0.0-macos-x64.tar.gz", "size": 57739378, "sha256": "d23a02e3e453f9f1acd682aaf0a978deae221d8311bdafb3c88f4af272fe5f6e" }
+    ]
+  }
+]

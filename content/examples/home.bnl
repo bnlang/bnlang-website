@@ -1,0 +1,13 @@
+// The grade for each score
+function grade(score: int): &str {
+    if score >= 80 { return "A+" }
+    if score >= 60 { return "B" }
+    return "C"
+}
+
+function main() {
+    let scores = [85, 72, 50]
+    for score in scores {
+        println("{score}: {grade(score)}")
+    }
+}

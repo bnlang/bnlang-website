@@ -1,0 +1,13 @@
+// বাংলা and English, in one file
+function গ্রেড(নম্বর: int): &str {
+    if নম্বর >= 80 { ফেরত "A+" }
+    যদি নম্বর >= 60 { return "B" }
+    return "C"
+}
+
+ফাংশন main() {
+    let scores = [85, 72, 50]
+    প্রতি score in scores {
+        লাইনলিখুন("{score}: {গ্রেড(score)}")
+    }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "postgres",
+    "repo": "https://github.com/bnlang/postgres",
+    "tags": [
+      "database"
+    ],
+    "version": "0.1.0",
+    "description": "A PostgreSQL client for Bnlang",
+    "readme": true
+  }
+]

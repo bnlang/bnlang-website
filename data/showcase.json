@@ -1,0 +1,74 @@
+[
+  {
+    "title": "bnl",
+    "link": "https://github.com/bnlang/bnl",
+    "summary": {
+      "en": "The Bnlang compiler, written in Bnlang: it checks, builds, formats, tests and translates code, for 7 systems, WebAssembly and microcontrollers.",
+      "bn": "Bnlang-এ লেখা Bnlang কম্পাইলার: কোড পরীক্ষা, বিল্ড, ফরম্যাট, টেস্ট ও অনুবাদ করে; ৭টি সিস্টেম, WebAssembly আর মাইক্রোকন্ট্রোলারের জন্য।"
+    },
+    "tags": ["compiler", "tools"]
+  },
+  {
+    "title": "postgres",
+    "link": "https://github.com/bnlang/postgres",
+    "summary": {
+      "en": "A PostgreSQL client: queries with parameters, transactions and TLS, in plain Bnlang.",
+      "bn": "একটি PostgreSQL ক্লায়েন্ট: প্যারামিটারসহ কোয়েরি, ট্রানজ্যাকশন ও TLS, পুরোটাই Bnlang-এ।"
+    },
+    "tags": ["database", "package"]
+  },
+  {
+    "title": "mysql",
+    "link": "https://github.com/bnlang/mysql",
+    "summary": {
+      "en": "A MySQL and MariaDB client with placeholder (?) parameters and prepared statements.",
+      "bn": "প্লেসহোল্ডার (?) প্যারামিটার ও প্রিপেয়ার্ড স্টেটমেন্টসহ একটি MySQL ও MariaDB ক্লায়েন্ট।"
+    },
+    "tags": ["database", "package"]
+  },
+  {
+    "title": "mongodb",
+    "link": "https://github.com/bnlang/mongodb",
+    "summary": {
+      "en": "A MongoDB driver with its own BSON library: documents, queries and updates.",
+      "bn": "নিজস্ব BSON লাইব্রেরিসহ একটি MongoDB ড্রাইভার: ডকুমেন্ট, কোয়েরি ও আপডেট।"
+    },
+    "tags": ["database", "package"]
+  },
+  {
+    "title": "sqlite",
+    "link": "https://github.com/bnlang/sqlite",
+    "summary": {
+      "en": "SQLite through the system's own library on Windows, Linux and macOS: nothing to install.",
+      "bn": "Windows, Linux ও macOS-এর নিজস্ব লাইব্রেরি দিয়ে SQLite: কিছু ইনস্টল করতে হয় না।"
+    },
+    "tags": ["database", "package"]
+  },
+  {
+    "title": "websocket",
+    "link": "https://github.com/bnlang/websocket",
+    "summary": {
+      "en": "WebSocket client and server, over plain TCP or TLS, with a chat example.",
+      "bn": "সাধারণ TCP বা TLS-এর ওপর WebSocket ক্লায়েন্ট ও সার্ভার, একটি চ্যাট উদাহরণসহ।"
+    },
+    "tags": ["web", "package"]
+  },
+  {
+    "title": "rp",
+    "link": "https://github.com/bnlang/rp",
+    "summary": {
+      "en": "The RP2040 chip of the Raspberry Pi Pico: clocks, GPIO, timers and UART; runs on the real board.",
+      "bn": "Raspberry Pi Pico-র RP2040 চিপ: ক্লক, GPIO, টাইমার ও UART; আসল বোর্ডে চলে।"
+    },
+    "tags": ["microcontroller", "package"]
+  },
+  {
+    "title": "stm32f4",
+    "link": "https://github.com/bnlang/stm32f4",
+    "summary": {
+      "en": "STM32F401 and F411 boards: clocks, GPIO, timers, UART and the watchdog.",
+      "bn": "STM32F401 ও F411 বোর্ড: ক্লক, GPIO, টাইমার, UART আর ওয়াচডগ।"
+    },
+    "tags": ["microcontroller", "package"]
+  }
+]

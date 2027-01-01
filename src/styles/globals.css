@@ -1,0 +1,326 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  /* English in Roboto; Bangla letters fall back to Noto Serif Bengali, also in code */
+  --font-sans: var(--font-roboto), var(--font-bengali), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-code), var(--font-bengali), ui-monospace, monospace;
+  --font-heading: var(--font-sans);
+  /* the flag's colors: fills (buttons, badges) stay the same in both themes; text uses
+     brand-green / brand-red, lighter in the dark theme so it stays readable */
+  --color-bd-green: #006747;
+  --color-bd-red: #da291c;
+  --color-brand-green: var(--brand-green);
+  --color-brand-red: var(--brand-red);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.5rem;
+  --brand-green: #006747;
+  --brand-red: #c42417;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --brand-green: #3fb88a;
+  --brand-red: #f26b5f;
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  /* links to a heading of the page ("On this page") glide there; opening another page
+     still jumps (data-scroll-behavior on <html> tells Next.js) */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+/* Code colored by Shiki (src/lib/highlight.ts): each token carries its light and dark color */
+.shiki,
+.shiki span {
+  color: var(--shiki-light);
+  background-color: var(--shiki-light-bg);
+}
+
+.dark .shiki,
+.dark .shiki span {
+  color: var(--shiki-dark);
+  background-color: var(--shiki-dark-bg);
+}
+
+/* a block that is always dark (the home page's program) */
+.code-dark .shiki,
+.code-dark .shiki span {
+  color: var(--shiki-dark);
+  background-color: var(--shiki-dark-bg);
+}
+
+/* the home page's program: a little larger than code in the docs */
+.code-dark .shiki {
+  font-size: 0.9375rem;
+}
+
+.shiki {
+  overflow-x: auto;
+  padding: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  tab-size: 4;
+}
+
+/* code blocks in Docs and Learn: a little larger and heavier (the code fonts are variable) */
+.docs-content .shiki {
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+/* Pages made from Markdown (the docs): src/lib/markdown.ts */
+@layer components {
+  .docs-content {
+    line-height: 1.75;
+    overflow-wrap: anywhere; /* long names and links wrap on small screens */
+  }
+  .docs-content > * + * {
+    margin-top: 1.1em;
+  }
+  .docs-content h2 {
+    margin-top: 2.5rem;
+    scroll-margin-top: 5rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.4rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .docs-content h3,
+  .docs-content h4 {
+    margin-top: 2rem;
+    scroll-margin-top: 5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  .docs-content a {
+    color: var(--brand-green);
+    text-underline-offset: 4px;
+  }
+  .docs-content a:hover {
+    text-decoration: underline;
+  }
+  .docs-content ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+  }
+  .docs-content ol {
+    list-style: decimal;
+    padding-left: 1.5rem;
+  }
+  .docs-content li + li {
+    margin-top: 0.35em;
+  }
+  .docs-content :not(pre) > code {
+    border-radius: 0.3rem;
+    background: var(--muted);
+    padding: 0.1em 0.35em;
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+  }
+  .docs-content strong {
+    font-weight: 600;
+  }
+  .docs-content blockquote {
+    border-left: 3px solid var(--brand-green);
+    padding-left: 1rem;
+    color: var(--muted-foreground);
+  }
+  .docs-content table {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  .docs-content th,
+  .docs-content td {
+    border: 1px solid var(--border);
+    padding: 0.45rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  .docs-content th {
+    background: var(--muted);
+    font-weight: 600;
+  }
+  .docs-content .code-block {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+  }
+}
+
+/* The copy button of a Docs or Learn code block (lib/markdown, components/code-copy): like an
+   outline icon button, shown on hover or focus where the pointer can hover. */
+.code-copy {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--border);
+  border-radius: min(var(--radius-md), 10px);
+  background: var(--background);
+  color: var(--foreground);
+  cursor: pointer;
+  transition: opacity 150ms, background-color 150ms;
+}
+.code-copy:hover {
+  background: var(--muted);
+}
+.code-copy:focus-visible {
+  outline: 3px solid color-mix(in oklab, var(--ring) 50%, transparent);
+  outline-offset: 0;
+}
+.code-copy svg {
+  width: 1rem;
+  height: 1rem;
+  pointer-events: none;
+}
+.code-copy .code-copied-icon,
+.code-copy[data-state="copied"] .code-copy-icon {
+  display: none;
+}
+.code-copy[data-state="copied"] .code-copied-icon {
+  display: block;
+}
+@media (hover: hover) {
+  .code-block .code-copy {
+    opacity: 0;
+  }
+  .code-block:hover .code-copy,
+  .code-copy:focus-visible,
+  .code-copy[data-state="copied"] {
+    opacity: 1;
+  }
+}
+
+/* Docs and Learn use the whole window (their layout is marked data-wide-page), and so does
+   the header there: its `site-width` row loses the max width and has a small side padding.
+   Unlayered, so it wins over the utilities. */
+body:has([data-wide-page]) .site-width {
+  max-width: none;
+  padding-inline: calc(var(--spacing) * 5);
+}
